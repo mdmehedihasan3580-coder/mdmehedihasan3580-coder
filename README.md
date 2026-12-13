@@ -1,6 +1,6 @@
 # Hi there, I'm MD Mehedi Hasan 👋
 
-**Android (Kotlin) & Full-Stack Web Developer** · Creative Agency: **MirrorBook** · Bangladesh
+**Android (Kotlin) & Full-Stack Web Developer** · Bangladesh
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--mehedi--2057.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-mehedi-2057.vercel.app)
 
@@ -10,7 +10,7 @@
 
 - 📱 Building minimalist, high-craft **Android apps** with **Kotlin** (focused on clean UI and pure-black OLED experiences).
 - 🌐 Developing modern **full-stack web applications** with **TypeScript, Vite, Node.js, Firebase,** and **Vercel**.
-- 🎨 Collaborating on remote creative & software development projects at **MirrorBook** from Bangladesh.
+- 🚀 Exploring mobile UI/UX, productivity utilities, and scalable web apps from Bangladesh.
 
 ---
 
