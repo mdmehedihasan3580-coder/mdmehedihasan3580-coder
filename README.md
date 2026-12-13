@@ -2,7 +2,7 @@
 
 **Android (Kotlin) & Full-Stack Web Developer** · Bangladesh
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--mehedi--2057.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-mehedi-2057.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-the--mehedihasan.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://the-mehedihasan.vercel.app/)
 
 ---
 
@@ -33,5 +33,5 @@
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | [**Flip Clock App**](https://github.com/mdmehedihasan3580-coder/flip-clock-app) | Minimalist pure-black OLED Flip Clock, Pomodoro Timer & Stopwatch | Kotlin, Android, GitHub Actions |
-| [**Portfolio**](https://portfolio-mehedi-2057.vercel.app) | Personal portfolio web app | TypeScript, Vite, Firebase, Vercel |
+| [**Portfolio**](https://the-mehedihasan.vercel.app/) | Personal portfolio web app | TypeScript, Vite, Firebase, Vercel |
 | **HishabKhata (Expense Tracker)** | Modern personal & business financial tracker *(Private / In Progress)* | TypeScript, Web |
