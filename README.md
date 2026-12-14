@@ -34,4 +34,4 @@
 | :--- | :--- | :--- |
 | [**Flip Clock App**](https://github.com/mdmehedihasan3580-coder/flip-clock-app) | Minimalist pure-black OLED Flip Clock, Pomodoro Timer & Stopwatch | Kotlin, Android, GitHub Actions |
 | [**Portfolio**](https://the-mehedihasan.vercel.app/) | Personal portfolio web app | TypeScript, Vite, Firebase, Vercel |
-| **HishabKhata (Expense Tracker)** | Modern personal & business financial tracker *(Private / In Progress)* | TypeScript, Web |
+| [**HishabKhata (Expense Tracker)**](https://github.com/mdmehedihasan3580-coder/Expense-Tracker) | Modern personal & business financial tracker | TypeScript, Firebase, Capacitor, Web |
