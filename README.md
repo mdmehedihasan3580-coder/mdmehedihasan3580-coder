@@ -10,9 +10,7 @@
 
   <br />
 
-  [![Portfolio](https://img.shields.io/badge/Portfolio-the--mehedihasan.vercel.app-0969da?style=for-the-badge&logo=vercel&logoColor=white)](https://the-mehedihasan.vercel.app/)
-  [![Followers](https://img.shields.io/github/followers/mdmehedihasan3580-coder?label=Followers&style=for-the-badge&color=0a2540&labelColor=0969da)](https://github.com/mdmehedihasan3580-coder?tab=followers)
-  ![Profile Views](https://komarev.com/ghpvc/?username=mdmehedihasan3580-coder&style=for-the-badge&color=0969da&label=Profile+Views)
+  <a href="https://the-mehedihasan.vercel.app/"><img src="./portfolio-badge.svg" height="34" alt="Portfolio — the-mehedihasan.vercel.app" /></a>
 </div>
 
 ## 👨‍💻 About Me
@@ -49,11 +47,4 @@
 
 <div align="center">
   <a href="https://the-mehedihasan.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/mdmehedihasan3580-coder">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-
-  <p><sub>⭐ If you like my work, don’t forget to leave a star!</sub></p>
-</div>
+    <img src="https://img.shields.io/badge/Portfolio-0969da?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
