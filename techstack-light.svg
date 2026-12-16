@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 226" width="100%" role="img" aria-label="Tech Stack">
+<defs><clipPath id="tc"><rect x="1" y="1" width="878" height="224" rx="14"/></clipPath>
+<linearGradient id="ts" gradientUnits="userSpaceOnUse" x1="-240" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#0969da" stop-opacity="0"/><stop offset=".5" stop-color="#54aeff"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/><animate attributeName="x1" values="-240;880;880" keyTimes="0;0.5;1" dur="7s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1120;1120" keyTimes="0;0.5;1" dur="7s" begin="0.4s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="tsh" x1="0" x2="1"><stop offset="0" stop-color="#0969da" stop-opacity="0"/><stop offset=".5" stop-color="#0969da"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></linearGradient>
+<radialGradient id="tg" cx="0" cy=".5" r="1"><stop offset="0" stop-color="#0969da" stop-opacity=".08"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="878" height="224" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+<g clip-path="url(#tc)"><rect width="520" height="226" fill="url(#tg)"/><rect x="-240" y="1" width="240" height="224" fill="url(#tsh)" opacity=".06"><animate attributeName="x" values="-240;880;880" keyTimes="0;0.5;1" dur="7s" begin="0.4s" repeatCount="indefinite"/></rect></g>
+<rect x="1" y="1" width="878" height="224" rx="14" fill="none" stroke="url(#ts)" stroke-width="2"/>
+<text x="28" y="54" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#0969da">MOBILE</text>
+<rect x="210" y="33" width="96" height="34" rx="17" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="229" cy="50" r="5" fill="#7F52FF"/>
+<text x="244" y="55" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#1f2328">Kotlin</text>
+<rect x="318" y="33" width="105" height="34" rx="17" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="337" cy="50" r="5" fill="#2EA44F"/>
+<text x="352" y="55" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#1f2328">Android</text>
+<path d="M28 82H852" stroke="#d8dee4" stroke-width="1"/>
+<text x="28" y="117" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#0969da">WEB</text>
+<rect x="210" y="96" width="130" height="34" rx="17" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="229" cy="113" r="5" fill="#3178C6"/>
+<text x="244" y="118" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#1f2328">TypeScript</text>
+<rect x="352" y="96" width="80" height="34" rx="17" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="371" cy="113" r="5" fill="#646CFF"/>
+<text x="386" y="118" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#1f2328">Vite</text>
+<rect x="444" y="96" width="105" height="34" rx="17" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="463" cy="113" r="5" fill="#339933"/>
+<text x="478" y="118" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#1f2328">Node.js</text>
+<rect x="561" y="96" width="71" height="34" rx="17" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="580" cy="113" r="5" fill="#d9a441"/>
+<text x="595" y="118" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#1f2328">Bun</text>
+<path d="M28 145H852" stroke="#d8dee4" stroke-width="1"/>
+<text x="28" y="180" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#0969da">CLOUD &amp; DEVOPS</text>
+<rect x="210" y="159" width="113" height="34" rx="17" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="229" cy="176" r="5" fill="#FFA000"/>
+<text x="244" y="181" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#1f2328">Firebase</text>
+<rect x="335" y="159" width="96" height="34" rx="17" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="354" cy="176" r="5" fill="#1f2328"/>
+<text x="369" y="181" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#1f2328">Vercel</text>
+<rect x="443" y="159" width="164" height="34" rx="17" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="462" cy="176" r="5" fill="#0969da"/>
+<text x="477" y="181" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#1f2328">GitHub Actions</text>
+</svg>
