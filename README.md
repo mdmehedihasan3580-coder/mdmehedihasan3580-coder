@@ -48,3 +48,10 @@
 <div align="center">
   <a href="https://the-mehedihasan.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-0969da?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/mdmehedihasan3580-coder">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+
+  <p><sub>⭐ If you like my work, don’t forget to leave a star!</sub></p>
+</div>
