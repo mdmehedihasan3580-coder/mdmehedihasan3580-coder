@@ -5,7 +5,11 @@
   <br />
 
   <a href="https://github.com/mdmehedihasan3580-coder">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I%E2%80%99m+MD+Mehedi+Hasan+%F0%9F%91%8B;Building+minimalist+Android+apps+%F0%9F%93%B1;Pure-black+OLED+experiences+%F0%9F%96%A4;Full-stack+with+TypeScript+%26+Firebase+%F0%9F%8C%90;Based+in+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9" alt="Typing SVG" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I%E2%80%99m+MD+Mehedi+Hasan+%F0%9F%91%8B;Building+minimalist+Android+apps+%F0%9F%93%B1;Pure-black+OLED+experiences+%F0%9F%96%A4;Full-stack+with+TypeScript+%26+Firebase+%F0%9F%8C%90;Based+in+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9" />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=0969DA&center=true&vCenter=true&width=600&lines=Hi+there%2C+I%E2%80%99m+MD+Mehedi+Hasan+%F0%9F%91%8B;Building+minimalist+Android+apps+%F0%9F%93%B1;Pure-black+OLED+experiences+%F0%9F%96%A4;Full-stack+with+TypeScript+%26+Firebase+%F0%9F%8C%90;Based+in+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I%E2%80%99m+MD+Mehedi+Hasan+%F0%9F%91%8B;Building+minimalist+Android+apps+%F0%9F%93%B1;Pure-black+OLED+experiences+%F0%9F%96%A4;Full-stack+with+TypeScript+%26+Firebase+%F0%9F%8C%90;Based+in+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9" alt="Typing SVG" />
+    </picture>
   </a>
 
   <br />
@@ -15,32 +19,56 @@
 
 ## 👨‍💻 About Me
 
-<img src="./about.svg" alt="About Me" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./about.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./about-light.svg" />
+  <img src="./about.svg" alt="About Me" width="100%" />
+</picture>
 
 ## 🛠️ Tech Stack
 
-<img src="./techstack.svg" alt="Tech Stack" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./techstack.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./techstack-light.svg" />
+  <img src="./techstack.svg" alt="Tech Stack" width="100%" />
+</picture>
 
 ## 📊 Skills
 
-<img src="./skills.svg" alt="What I Work With" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./skills.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./skills-light.svg" />
+  <img src="./skills.svg" alt="What I Work With" width="100%" />
+</picture>
 
 ## 🚀 Featured Projects
 
 <a href="https://github.com/mdmehedihasan3580-coder/flip-clock-app">
-  <img src="./project-flip-clock.svg" alt="Flip Clock App" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./project-flip-clock.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./project-flip-clock-light.svg" />
+    <img src="./project-flip-clock.svg" alt="Flip Clock App" width="100%" />
+  </picture>
 </a>
 
 <br />
 
 <a href="https://the-mehedihasan.vercel.app/">
-  <img src="./project-portfolio.svg" alt="Portfolio" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./project-portfolio.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./project-portfolio-light.svg" />
+    <img src="./project-portfolio.svg" alt="Portfolio" width="100%" />
+  </picture>
 </a>
 
 <br />
 
 <a href="https://github.com/mdmehedihasan3580-coder/Expense-Tracker">
-  <img src="./project-hishabkhata.svg" alt="HishabKhata (Expense Tracker)" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./project-hishabkhata.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./project-hishabkhata-light.svg" />
+    <img src="./project-hishabkhata.svg" alt="HishabKhata (Expense Tracker)" width="100%" />
+  </picture>
 </a>
 
 ## 📫 Let’s Connect
