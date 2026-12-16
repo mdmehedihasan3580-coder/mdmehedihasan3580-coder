@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 140" width="100%" role="img" aria-label="Flip Clock App">
+<defs><clipPath id="p0c"><rect x="1" y="1" width="878" height="138" rx="14"/></clipPath>
+<linearGradient id="p0s" gradientUnits="userSpaceOnUse" x1="-240" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#0969da" stop-opacity="0"/><stop offset=".5" stop-color="#54aeff"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/><animate attributeName="x1" values="-240;880;880" keyTimes="0;0.5;1" dur="7s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1120;1120" keyTimes="0;0.5;1" dur="7s" begin="0.0s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="p0sh" x1="0" x2="1"><stop offset="0" stop-color="#0969da" stop-opacity="0"/><stop offset=".5" stop-color="#0969da"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></linearGradient>
+<radialGradient id="p0g" cx="0" cy=".5" r="1"><stop offset="0" stop-color="#0969da" stop-opacity=".08"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="878" height="138" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+<g clip-path="url(#p0c)"><rect width="520" height="140" fill="url(#p0g)"/><rect x="-240" y="1" width="240" height="138" fill="url(#p0sh)" opacity=".06"><animate attributeName="x" values="-240;880;880" keyTimes="0;0.5;1" dur="7s" begin="0.0s" repeatCount="indefinite"/></rect></g>
+<rect x="1" y="1" width="878" height="138" rx="14" fill="none" stroke="url(#p0s)" stroke-width="2"/>
+<rect x="28" y="38" width="64" height="64" rx="16" fill="#ddf4ff" stroke="#54aeff" stroke-opacity=".75" stroke-width="1.5"/>
+<g transform="translate(60,70)"><g fill="none" stroke="#0969da" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4s" begin="0.0s" repeatCount="indefinite"/><circle r="17"/><path d="M0-9V0l7 5"/></g></g>
+<text x="116" y="56" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#1f2328">Flip Clock App</text>
+<text x="852" y="40" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#0969da">ANDROID</text>
+<text x="116" y="82" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#59636e">Minimalist pure-black OLED Flip Clock, Pomodoro Timer &amp; Stopwatch</text>
+<rect x="116" y="96" width="65" height="24" rx="12" fill="#ddf4ff" stroke="#54aeff" stroke-opacity=".7"/>
+<text x="148.5" y="112" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#0969da">Kotlin</text>
+<rect x="189" y="96" width="72" height="24" rx="12" fill="#ddf4ff" stroke="#54aeff" stroke-opacity=".7"/>
+<text x="225.0" y="112" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#0969da">Android</text>
+<rect x="269" y="96" width="123" height="24" rx="12" fill="#ddf4ff" stroke="#54aeff" stroke-opacity=".7"/>
+<text x="330.5" y="112" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#0969da">GitHub Actions</text>
+<circle cx="838" cy="96" r="16" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<path d="M831 103L845 89M837 89H845V97" fill="none" stroke="#0969da" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0" dur="3s" repeatCount="indefinite"/></path>
+</svg>
