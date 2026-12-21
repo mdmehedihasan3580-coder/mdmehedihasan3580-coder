@@ -17,7 +17,7 @@
   <a href="https://the-mehedihasan.vercel.app/"><img src="./portfolio-badge.svg" height="34" alt="Portfolio — the-mehedihasan.vercel.app" /></a>
 </div>
 
-## 👨‍💻 About Me
+## 👨💻 About Me
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./about.svg" />
@@ -63,11 +63,11 @@
 
 <br />
 
-<a href="https://github.com/mdmehedihasan3580-coder/Expense-Tracker">
+<a href="https://github.com/mdmehedihasan3580-coder/Application-and-Software">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./project-hishabkhata.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./project-hishabkhata-light.svg" />
-    <img src="./project-hishabkhata.svg" alt="HishabKhata (Expense Tracker)" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./project-application-software.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./project-application-software-light.svg" />
+    <img src="./project-application-software.svg" alt="Application & Software" width="100%" />
   </picture>
 </a>
 
